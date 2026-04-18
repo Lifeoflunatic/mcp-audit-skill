@@ -1,0 +1,25 @@
+{
+  "name": "mcp-audit",
+  "version": "1.0.0",
+  "description": "MCP Infrastructure Audit Suite — Governance (30 rules), Testing (39 tests), and Health Monitoring for MCP servers. Works as a zero-install Claude Code skill or enhanced with pip packages.",
+  "author": {
+    "name": "OpenClaw",
+    "url": "https://github.com/Lifeoflunatic"
+  },
+  "repository": "https://github.com/Lifeoflunatic/mcp-audit-skill",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "governance",
+    "security",
+    "testing",
+    "health-monitoring",
+    "audit",
+    "compliance",
+    "model-context-protocol",
+    "claude-skills",
+    "agent-skills",
+    "devsecops",
+    "infrastructure"
+  ]
+}
