@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Security Audit — $500 Flat Rate</title>
+    <meta name="description" content="Professional MCP server security audit. 30 governance rules, 39 protocol tests, remediation report. $500 flat rate.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+        /* Hero */
+        .hero { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: white; padding: 80px 0 60px; text-align: center; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 16px; font-weight: 700; }
+        .hero .subtitle { font-size: 1.2rem; opacity: 0.9; margin-bottom: 16px; }
+        .hero .tagline { font-size: 1rem; opacity: 0.85; margin-bottom: 32px; color: #00d4ff; font-weight: 500; }
+        .hero .price { font-size: 3rem; font-weight: 800; color: #00d4ff; }
+        .hero .price-note { font-size: 0.95rem; opacity: 0.7; margin-top: 8px; }
+        .cta-btn { display: inline-block; background: #00d4ff; color: #0f0c29; padding: 16px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.1rem; margin-top: 24px; transition: transform 0.2s; }
+        .cta-btn:hover { transform: translateY(-2px); }
+
+        /* Stats */
+        .stats { display: flex; justify-content: center; gap: 48px; padding: 40px 0; background: #f8f9fa; }
+        .stat { text-align: center; }
+        .stat-num { font-size: 2rem; font-weight: 800; color: #302b63; }
+        .stat-label { font-size: 0.85rem; color: #666; margin-top: 4px; }
+
+        /* Sections */
+        section { padding: 60px 0; }
+        section h2 { font-size: 1.8rem; margin-bottom: 24px; text-align: center; }
+
+        /* What You Get */
+        .features { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        .feature { background: #f8f9fa; padding: 24px; border-radius: 12px; border-left: 4px solid #302b63; }
+        .feature h3 { font-size: 1.1rem; margin-bottom: 8px; color: #302b63; }
+        .feature p { font-size: 0.95rem; color: #555; }
+
+        /* Track Record */
+        .track-record { background: white; }
+        .track-record h2 { margin-bottom: 8px; }
+        .track-record .section-sub { text-align: center; color: #555; font-size: 0.95rem; margin-bottom: 28px; }
+        .audit-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .audit-table thead tr { background: #302b63; color: white; }
+        .audit-table th { padding: 12px 16px; text-align: left; font-weight: 600; }
+        .audit-table td { padding: 11px 16px; border-bottom: 1px solid #eee; }
+        .audit-table tbody tr:nth-child(even) { background: #f8f9fa; }
+        .audit-table tbody tr:last-child { background: #1a1a2e; color: white; font-weight: 700; }
+        .audit-table tbody tr:last-child td { border-bottom: none; }
+        .badge-critical { color: #e74c3c; font-weight: 700; }
+        .badge-high { color: #e67e22; font-weight: 700; }
+
+        /* Process */
+        .process { background: #f8f9fa; }
+        .steps { display: flex; flex-direction: column; gap: 16px; }
+        .step { display: flex; align-items: flex-start; gap: 16px; }
+        .step-num { background: #302b63; color: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+        .step-content h3 { font-size: 1rem; margin-bottom: 4px; }
+        .step-content p { font-size: 0.9rem; color: #555; }
+
+        /* Findings */
+        .finding-list { list-style: none; }
+        .finding-list li { padding: 12px 0; border-bottom: 1px solid #eee; font-size: 0.95rem; }
+        .finding-list li::before { content: "→ "; color: #e74c3c; font-weight: 700; }
+
+        /* CTA bottom */
+        .cta-section { background: linear-gradient(135deg, #0f0c29, #302b63); color: white; text-align: center; padding: 60px 0; }
+        .cta-section h2 { color: white; }
+        .cta-section p { opacity: 0.9; margin-bottom: 24px; }
+
+        /* Footer */
+        footer { text-align: center; padding: 24px; font-size: 0.85rem; color: #999; }
+        footer a { color: #302b63; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .hero .price { font-size: 2.2rem; }
+            .features { grid-template-columns: 1fr; }
+            .stats { flex-direction: column; gap: 16px; }
+            .audit-table { font-size: 0.82rem; }
+            .audit-table th, .audit-table td { padding: 9px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>MCP Server Security Audit</h1>
+            <p class="subtitle">Professional security audit for your Model Context Protocol infrastructure.<br>We audited Microsoft's Playwright MCP (31K stars) and found 16 vulnerabilities. Is yours next?</p>
+            <p class="tagline">We audited the most popular MCP servers including Microsoft's Playwright MCP (31K stars). Found 86 vulnerabilities across 6 servers.</p>
+            <div class="price">$500</div>
+            <p class="price-note">Flat rate per server. No hourly billing. No surprises.</p>
+            <a href="mailto:harshil@openclaw.dev?subject=MCP%20Security%20Audit%20Request" class="cta-btn">Book Your Audit</a>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat"><div class="stat-num">6</div><div class="stat-label">Servers Audited</div></div>
+        <div class="stat"><div class="stat-num">86</div><div class="stat-label">Vulnerabilities</div></div>
+        <div class="stat"><div class="stat-num">19</div><div class="stat-label">CRITICAL Findings</div></div>
+        <div class="stat"><div class="stat-num">76K+</div><div class="stat-label">Stars Covered</div></div>
+    </div>
+
+    <section>
+        <div class="container">
+            <h2>What You Get</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Access Control Audit</h3>
+                    <p>Authentication enforcement, RBAC configuration, least-privilege verification, session management.</p>
+                </div>
+                <div class="feature">
+                    <h3>Security Assessment</h3>
+                    <p>TLS enforcement, secrets management, input validation, injection testing, output sanitization.</p>
+                </div>
+                <div class="feature">
+                    <h3>Protocol Compliance</h3>
+                    <p>39 tests across initialization, tool discovery, resource access, error handling, and transport.</p>
+                </div>
+                <div class="feature">
+                    <h3>Data Governance</h3>
+                    <p>PII handling, encryption at rest/transit, data retention, logging and audit trail review.</p>
+                </div>
+                <div class="feature">
+                    <h3>Remediation Report</h3>
+                    <p>Prioritized findings with severity ratings, code-level fix recommendations, and implementation guidance.</p>
+                </div>
+                <div class="feature">
+                    <h3>Certified Badge</h3>
+                    <p>Pass the audit and display "MCP Audit Certified" in your README. Builds trust with users and enterprises.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="track-record">
+        <div class="container">
+            <h2>Track Record</h2>
+            <p class="section-sub">Every audit completed. Every finding documented. Real results from the most popular MCP servers.</p>
+            <table class="audit-table">
+                <thead>
+                    <tr>
+                        <th>Server</th>
+                        <th>Stars</th>
+                        <th>Findings</th>
+                        <th>CRITICAL</th>
+                        <th>HIGH</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>microsoft/playwright-mcp</td>
+                        <td>31,344</td>
+                        <td>16</td>
+                        <td class="badge-critical">4</td>
+                        <td class="badge-high">5</td>
+                    </tr>
+                    <tr>
+                        <td>mcp-chrome</td>
+                        <td>11,282</td>
+                        <td>17</td>
+                        <td class="badge-critical">5</td>
+                        <td class="badge-high">5</td>
+                    </tr>
+                    <tr>
+                        <td>git-mcp / GitMCP</td>
+                        <td>7,964</td>
+                        <td>14</td>
+                        <td class="badge-critical">1</td>
+                        <td class="badge-high">4</td>
+                    </tr>
+                    <tr>
+                        <td>DesktopCommanderMCP</td>
+                        <td>5,900</td>
+                        <td>14</td>
+                        <td class="badge-critical">4</td>
+                        <td class="badge-high">5</td>
+                    </tr>
+                    <tr>
+                        <td>mcp-server-mysql</td>
+                        <td>1,500</td>
+                        <td>11</td>
+                        <td class="badge-critical">2</td>
+                        <td class="badge-high">5</td>
+                    </tr>
+                    <tr>
+                        <td>mcp-server-kubernetes</td>
+                        <td>1,300</td>
+                        <td>14</td>
+                        <td class="badge-critical">3</td>
+                        <td class="badge-high">5</td>
+                    </tr>
+                    <tr>
+                        <td>TOTAL</td>
+                        <td>76,290</td>
+                        <td>86</td>
+                        <td>19</td>
+                        <td>29</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-content">
+                        <h3>Share your MCP server</h3>
+                        <p>Send us your GitHub repo URL or deployment details. We handle the rest.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-content">
+                        <h3>Automated + manual audit</h3>
+                        <p>We run 30 governance rules and 39 protocol tests, then manually verify findings and check for edge cases.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-content">
+                        <h3>Receive your report (48h)</h3>
+                        <p>Detailed findings with severity ratings, remediation code, and a pass/fail governance scorecard.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div class="step-content">
+                        <h3>Fix and certify</h3>
+                        <p>Implement fixes using our guidance. We re-test for free and issue the certified badge.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>What We Commonly Find</h2>
+            <ul class="finding-list">
+                <li>Browser automation servers giving AI full access to user sessions and saved passwords</li>
+                <li>One-click installs deploying with maximum permissions by default</li>
+                <li>"Read-only" database servers that don't enforce read-only at the protocol level</li>
+                <li>Browser control servers exposing session tokens to the LLM</li>
+                <li>No rate limiting on messaging tools (WhatsApp, Slack, email sends)</li>
+                <li>Kubernetes servers with no namespace restrictions</li>
+                <li>Secrets passed as plaintext in tool arguments</li>
+                <li>Missing audit logging for tool invocations</li>
+                <li>No input validation on SQL or shell-accepting tools</li>
+                <li>OAuth tokens stored in MCP config files without encryption</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Secure Your MCP Servers</h2>
+            <p>We've found 86 vulnerabilities across the 6 most popular MCP servers (76K+ combined stars). Is yours next?</p>
+            <a href="mailto:harshil@openclaw.dev?subject=MCP%20Security%20Audit%20Request" class="cta-btn">Book Your Audit — $500</a>
+            <p style="margin-top: 24px; font-size: 0.9rem; opacity: 0.7;">
+                Or try the free open-source version:<br>
+                <a href="https://github.com/Lifeoflunatic/mcp-audit-skill" style="color: #00d4ff;">github.com/Lifeoflunatic/mcp-audit-skill</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built by <a href="https://github.com/Lifeoflunatic">Harshil Patel</a> &middot; Open-source tool: <a href="https://github.com/Lifeoflunatic/mcp-audit-skill">mcp-audit-skill</a></p>
+    </footer>
+</body>
+</html>
